@@ -1,0 +1,27 @@
+---
+title: "CV"
+output:
+  html_document:
+    toc: false
+---
+
+## Curriculum Vitae
+
+A PDF version of my most recent CV is embedded below. Use the buttons to download it or open it in a new tab.
+
+<div class="cv-actions">
+  <a href="files/cv.pdf" download><i class="fa-solid fa-download"></i>&nbsp; Download PDF</a>
+  <a href="files/cv.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-up-right-from-square"></i>&nbsp; Open in new tab</a>
+</div>
+
+<div class="cv-frame-wrap">
+  <iframe src="files/cv.pdf#toolbar=0&navpanes=0&view=FitH" title="Ziqi Guo — CV"></iframe>
+</div>
+
+<p style="margin-top: 18px; font-size: 0.9rem; color: var(--text-muted);">
+If the PDF does not render in your browser (some mobile browsers block inline PDFs), please use the <a href="files/cv.pdf">direct download link</a>.
+</p>
+
+<div class="site-footer">
+  © 2026 Ziqi Guo · Built with R Markdown + custom CSS · <a href="https://github.com/ziqiguo567/ziqiguo567.github.io">Source</a>
+</div>

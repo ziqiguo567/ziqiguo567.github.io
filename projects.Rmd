@@ -1,0 +1,78 @@
+---
+title: "Projects"
+output:
+  html_document:
+    toc: false
+---
+
+## Selected graduate projects
+
+A short walkthrough of two recent graduate-level projects. Both pair statistical methodology with a real applied question; both are open-source.
+
+<div class="project-grid">
+
+<div class="project-card">
+
+<h3>Handling Left-Censored Exposure Data in Logistic Regression</h3>
+<div class="project-meta">MSPH Capstone · advised by Prof. Robert Lyles · Rollins School of Public Health, Emory University · 2025–2026</div>
+
+<p>
+Environmental and occupational health studies routinely face <strong>limits of detection</strong>: when an instrument cannot quantify an exposure below some threshold δ, the value is recorded as a "non-detect." A common shortcut is to plug in δ/2 — and that shortcut can quietly bias the estimated effect of exposure on disease by 40 % or more.
+</p>
+
+<p>
+This project develops and benchmarks a <strong>SIMEX-like extrapolation approach</strong> for the censored-exposure problem in logistic regression, then runs a head-to-head Monte Carlo simulation (500 replications) against seven competing methods — naïve substitution at δ, δ/2, δ/√2; complete-case deletion; missing-indicator; and the discriminant-function MLE — under both correctly specified and misspecified exposure distributions, with censoring fractions of 20 %, 35 %, and 50 %. The deliverable is an interactive <strong>flexdashboard</strong> that lets readers explore bias, empirical SD, and 95 % CI coverage for every method × censoring level, with practical guidance on which method to reach for and when.
+</p>
+
+<div class="tag-row">
+  <span class="tag">SAS simulation</span>
+  <span class="tag">R / plotly</span>
+  <span class="tag">flexdashboard</span>
+  <span class="tag">measurement error</span>
+  <span class="tag">SIMEX</span>
+</div>
+
+<div class="links">
+  <a href="https://ziqiguo567.github.io/simex-dashboard/" target="_blank" rel="noopener"><i class="fa-solid fa-chart-line"></i>&nbsp; Live dashboard</a>
+  <a href="https://github.com/ziqiguo567/simex-dashboard" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>&nbsp; GitHub repository</a>
+</div>
+
+</div>
+
+<div class="project-card">
+
+<h3>Psychological Distress and Adverse Childhood Experiences Among Low-Income Kenyan Mothers</h3>
+<div class="project-meta">PATHWAYS Leadership for Progress · longitudinal mental-health study · 2024–present</div>
+
+<p>
+Adverse Childhood Experiences (ACEs) are a known driver of adult mental-health risk, but most evidence comes from high-income settings and from cross-sectional surveys. This project asks two questions in a very different context: <em>how does ACE exposure shape psychological distress over time among low-income Kenyan mothers, and does a microcredit intervention close that gap?</em>
+</p>
+
+<p>
+Working with <strong>313 mothers and 2,522 K6 distress observations across up to 14 follow-ups</strong>, I led the longitudinal analysis using <strong>linear mixed-effects models</strong> with random intercepts and quadratic time effects. The K6 trajectory shows a striking <strong>inverted-U shape</strong> — distress rises through the early follow-ups, peaks during the COVID-19 disruption window, and recovers afterwards. I tested two competing explanations (seasonal effects and selective attrition) and ruled both out. ACE burden was associated with higher baseline distress and, separately, with attenuated benefit from the microcredit intervention (0 ACEs: ΔK-6 = −2.9 vs. 3+ ACEs: ΔK-6 = −0.6, p = 0.035), suggesting that economic interventions alone may be insufficient for the highest-risk subgroups and supporting integrated trauma-informed program design.
+</p>
+
+<div class="tag-row">
+  <span class="tag">SAS</span>
+  <span class="tag">mixed-effects models</span>
+  <span class="tag">longitudinal</span>
+  <span class="tag">global mental health</span>
+  <span class="tag">ACE / K6</span>
+</div>
+
+<div class="links">
+  <a href="https://github.com/ziqiguo567/ace-k6-longitudinal" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>&nbsp; GitHub repository</a>
+  <a href="mailto:zguo239@emory.edu?subject=ACE%20%E2%80%93%20K6%20Longitudinal%20Project"><i class="fa-solid fa-envelope"></i>&nbsp; Request analysis materials</a>
+</div>
+
+</div>
+
+</div>
+
+<p style="margin-top: 28px; color: var(--text-muted); font-size: 0.92rem;">
+For ongoing real-world evidence work at Grady Memorial Hospital (lumbar spinal stenosis utilization study, upper-extremity trauma RCT, osteoporosis care disparities meta-analysis) — see the <a href="cv.html">CV page</a>.
+</p>
+
+<div class="site-footer">
+  © 2026 Ziqi Guo · Built with R Markdown + custom CSS · <a href="https://github.com/ziqiguo567/ziqiguo567.github.io">Source</a>
+</div>

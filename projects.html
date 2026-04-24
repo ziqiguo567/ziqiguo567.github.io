@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Projects</title>
+
+<script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/cosmo.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet" />
+<link href="site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet" />
+<!-- Google Fonts: Inter for body, Source Serif 4 for accents -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+<!-- Modern Font Awesome 6 (covers fa-brands for github/linkedin and fa-solid for envelope) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<meta name="description" content="Ziqi Guo — MSPH in Biostatistics at Rollins School of Public Health, Emory University. Research on measurement-error correction, longitudinal mental-health analysis, and clinical real-world evidence.">
+<meta name="author" content="Ziqi Guo">
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+
+
+
+
+
+
+<link rel="stylesheet" href="styles.css" type="text/css" />
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Ziqi Guo</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li>
+  <a href="index.html">Home</a>
+</li>
+<li>
+  <a href="projects.html">Projects</a>
+</li>
+<li>
+  <a href="cv.html">CV</a>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        <li>
+  <a href="https://github.com/ziqiguo567">
+    <span class="fa fa-github fa-lg"></span>
+     
+  </a>
+</li>
+<li>
+  <a href="https://www.linkedin.com/in/ziqi-guo-432ab3343/">
+    <span class="fa fa-linkedin fa-lg"></span>
+     
+  </a>
+</li>
+<li>
+  <a href="mailto:zguo239@emory.edu">
+    <span class="fa fa-envelope fa-lg"></span>
+     
+  </a>
+</li>
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Projects</h1>
+
+</div>
+
+
+<div id="selected-graduate-projects" class="section level2">
+<h2>Selected graduate projects</h2>
+<p>A short walkthrough of two recent graduate-level projects. Both pair
+statistical methodology with a real applied question; both are
+open-source.</p>
+<div class="project-grid">
+<div class="project-card">
+<h3>
+Handling Left-Censored Exposure Data in Logistic Regression
+</h3>
+<div class="project-meta">
+MSPH Capstone · advised by Prof. Robert Lyles · Rollins School of Public
+Health, Emory University · 2025–2026
+</div>
+<p>
+Environmental and occupational health studies routinely face
+<strong>limits of detection</strong>: when an instrument cannot quantify
+an exposure below some threshold δ, the value is recorded as a
+“non-detect.” A common shortcut is to plug in δ/2 — and that shortcut
+can quietly bias the estimated effect of exposure on disease by 40 % or
+more.
+</p>
+<p>
+This project develops and benchmarks a <strong>SIMEX-like extrapolation
+approach</strong> for the censored-exposure problem in logistic
+regression, then runs a head-to-head Monte Carlo simulation (500
+replications) against seven competing methods — naïve substitution at δ,
+δ/2, δ/√2; complete-case deletion; missing-indicator; and the
+discriminant-function MLE — under both correctly specified and
+misspecified exposure distributions, with censoring fractions of 20 %,
+35 %, and 50 %. The deliverable is an interactive
+<strong>flexdashboard</strong> that lets readers explore bias, empirical
+SD, and 95 % CI coverage for every method × censoring level, with
+practical guidance on which method to reach for and when.
+</p>
+<div class="tag-row">
+<p><span class="tag">SAS simulation</span> <span class="tag">R /
+plotly</span> <span class="tag">flexdashboard</span> <span
+class="tag">measurement error</span> <span class="tag">SIMEX</span></p>
+</div>
+<div class="links">
+<p><a href="https://ziqiguo567.github.io/simex-dashboard/" target="_blank" rel="noopener"><i class="fa-solid fa-chart-line"></i> 
+Live dashboard</a>
+<a href="https://github.com/ziqiguo567/simex-dashboard" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> 
+GitHub repository</a></p>
+</div>
+</div>
+<div class="project-card">
+<h3>
+Psychological Distress and Adverse Childhood Experiences Among
+Low-Income Kenyan Mothers
+</h3>
+<div class="project-meta">
+PATHWAYS Leadership for Progress · longitudinal mental-health study ·
+2024–present
+</div>
+<p>
+Adverse Childhood Experiences (ACEs) are a known driver of adult
+mental-health risk, but most evidence comes from high-income settings
+and from cross-sectional surveys. This project asks two questions in a
+very different context: <em>how does ACE exposure shape psychological
+distress over time among low-income Kenyan mothers, and does a
+microcredit intervention close that gap?</em>
+</p>
+<p>
+Working with <strong>313 mothers and 2,522 K6 distress observations
+across up to 14 follow-ups</strong>, I led the longitudinal analysis
+using <strong>linear mixed-effects models</strong> with random
+intercepts and quadratic time effects. The K6 trajectory shows a
+striking <strong>inverted-U shape</strong> — distress rises through the
+early follow-ups, peaks during the COVID-19 disruption window, and
+recovers afterwards. I tested two competing explanations (seasonal
+effects and selective attrition) and ruled both out. ACE burden was
+associated with higher baseline distress and, separately, with
+attenuated benefit from the microcredit intervention (0 ACEs: ΔK-6 =
+−2.9 vs. 3+ ACEs: ΔK-6 = −0.6, p = 0.035), suggesting that economic
+interventions alone may be insufficient for the highest-risk subgroups
+and supporting integrated trauma-informed program design.
+</p>
+<div class="tag-row">
+<p><span class="tag">SAS</span> <span class="tag">mixed-effects
+models</span> <span class="tag">longitudinal</span> <span
+class="tag">global mental health</span> <span class="tag">ACE /
+K6</span></p>
+</div>
+<div class="links">
+<p><a href="https://github.com/ziqiguo567/ace-k6-longitudinal" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> 
+GitHub repository</a>
+<a href="mailto:zguo239@emory.edu?subject=ACE%20%E2%80%93%20K6%20Longitudinal%20Project"><i class="fa-solid fa-envelope"></i> 
+Request analysis materials</a></p>
+</div>
+</div>
+</div>
+<p style="margin-top: 28px; color: var(--text-muted); font-size: 0.92rem;">
+For ongoing real-world evidence work at Grady Memorial Hospital (lumbar
+spinal stenosis utilization study, upper-extremity trauma RCT,
+osteoporosis care disparities meta-analysis) — see the
+<a href="cv.html">CV page</a>.
+</p>
+<div class="site-footer">
+<p>© 2026 Ziqi Guo · Built with R Markdown + custom CSS ·
+<a href="https://github.com/ziqiguo567/ziqiguo567.github.io">Source</a></p>
+</div>
+</div>
+
+
+
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

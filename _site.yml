@@ -1,0 +1,30 @@
+name: "Ziqi Guo"
+output_dir: "."
+exclude: ["Resume_ZiqiGuo.docx", "*.pptx", "README.md"]
+
+navbar:
+  title: "Ziqi Guo"
+  left:
+    - text: "Home"
+      href: index.html
+    - text: "Projects"
+      href: projects.html
+    - text: "CV"
+      href: cv.html
+  right:
+    - icon: fa-github fa-lg
+      href: https://github.com/ziqiguo567
+    - icon: fa-linkedin fa-lg
+      href: https://www.linkedin.com/in/ziqi-guo-432ab3343/
+    - icon: fa-envelope fa-lg
+      href: mailto:zguo239@emory.edu
+
+output:
+  html_document:
+    theme: cosmo
+    highlight: tango
+    css: styles.css
+    include:
+      in_header: header.html
+    self_contained: false
+    lib_dir: site_libs

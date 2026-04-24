@@ -1,0 +1,69 @@
+---
+title: "Ziqi Guo"
+output:
+  html_document:
+    toc: false
+---
+
+<div class="hero">
+  <div class="eyebrow">Hello — welcome.</div>
+  <h1>Ziqi Guo</h1>
+  <p class="lead">
+    Master of Science in Public Health candidate in Biostatistics at Emory University's Rollins School of Public Health. I build and evaluate statistical methods that make health research more honest about its data — especially when that data is censored, longitudinal, or messy in the ways real-world health data tends to be.
+  </p>
+  <div class="hero-meta">
+    <span><i class="fa-solid fa-graduation-cap"></i>&nbsp; MSPH Biostatistics, Emory · 2026</span>
+    <span><i class="fa-solid fa-location-dot"></i>&nbsp; Atlanta, GA</span>
+    <span><i class="fa-solid fa-envelope"></i>&nbsp; <a href="mailto:zguo239@emory.edu" style="color:#fff; border-bottom-color: rgba(255,255,255,0.5);">zguo239@emory.edu</a></span>
+  </div>
+</div>
+
+<div class="row-cols-2">
+
+<div class="about-block">
+
+## About me
+
+I am finishing my MSPH in Biostatistics at the **Rollins School of Public Health, Emory University** (May 2026). My work sits at the intersection of statistical methodology and applied health research: I develop and stress-test methods on simulated data, then carry the same rigor into real clinical and epidemiologic studies.
+
+My capstone, advised by **Prof. Robert Lyles**, develops a **SIMEX-like extrapolation approach** for handling left-censored exposure data — the kind of data that arises whenever a laboratory instrument cannot measure an exposure below its detection limit. I compare it head-to-head against substitution, missing-indicator, and maximum-likelihood approaches under both correctly specified and misspecified models.
+
+Outside of the capstone I work as a **Data Analyst** at Grady Memorial Hospital's Department of Orthopedics on retrospective real-world evidence studies and randomized trials, and on the **PATHWAYS Leadership for Progress** longitudinal mental-health study of low-income Kenyan mothers.
+
+## Research interests
+
+- **Measurement error & censoring** — SIMEX, regression calibration, multiple imputation under detection limits
+- **Longitudinal & mixed-effects modeling** — trauma trajectories, dose–response moderation, growth curves
+- **Real-world evidence** — claims-based outcomes research, time-to-event analysis under healthcare disparities
+- **Reproducible statistical computing** — SAS, R, Python, automated SAP-driven analysis pipelines
+
+</div>
+
+<div>
+
+<div class="sidebar-card">
+<h3>At a glance</h3>
+<ul>
+  <li><span class="label">Program</span><br>MSPH Biostatistics</li>
+  <li><span class="label">Institution</span><br>Rollins SPH, Emory University</li>
+  <li><span class="label">Expected</span><br>May 2026</li>
+  <li><span class="label">Advisor</span><br>Prof. Robert Lyles</li>
+  <li><span class="label">Tools</span><br>SAS · R · Python · SQL</li>
+</ul>
+</div>
+
+<div class="sidebar-card" style="margin-top: 18px;">
+<h3>Education</h3>
+<ul>
+  <li><span class="label">Emory University</span><br>MSPH, Biostatistics — 2026 (expected)</li>
+  <li><span class="label">UC Davis</span><br>BS, Biological Science — 2024</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+
+<div class="site-footer">
+  © 2026 Ziqi Guo · Built with R Markdown + custom CSS · <a href="https://github.com/ziqiguo567/ziqiguo567.github.io">Source</a>
+</div>
