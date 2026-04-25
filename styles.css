@@ -273,27 +273,9 @@ a:hover {
   border-color: var(--blue);
 }
 
-/* ----- CV embed wrapper ----- */
-.cv-frame-wrap {
-  position: relative;
-  width: 100%;
-  height: 1200px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow-md);
-  margin-top: 18px;
-}
-.cv-frame-wrap iframe,
-.cv-frame-wrap object,
-.cv-frame-wrap embed {
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
-}
+/* ----- CV page (HTML-rendered resume) ----- */
 .cv-actions {
-  margin-top: 14px;
+  margin: 0 0 22px;
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
@@ -302,16 +284,126 @@ a:hover {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 8px 16px;
+  padding: 9px 18px;
   background: var(--blue);
   color: #fff;
   border-radius: 6px;
   font-weight: 500;
   border-bottom: none;
+  font-size: 0.93rem;
 }
 .cv-actions a:hover {
   background: var(--navy);
   color: #fff;
+}
+
+.cv-doc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 38px 44px;
+  box-shadow: var(--shadow-sm);
+}
+
+.cv-doc h2 {
+  border: none;
+  font-size: 1.15rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--navy);
+  margin: 28px 0 14px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--border);
+}
+.cv-doc h2:first-of-type { margin-top: 22px; }
+
+.cv-header {
+  margin-bottom: 8px;
+  padding-bottom: 18px;
+  border-bottom: 3px solid var(--navy);
+}
+.cv-header h2 {
+  border: none !important;
+  text-transform: none !important;
+  letter-spacing: -0.01em !important;
+  font-size: 2rem !important;
+  color: var(--navy);
+  margin: 0 0 4px !important;
+  padding: 0 !important;
+}
+.cv-tagline {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-style: italic;
+  color: var(--text-muted);
+  font-size: 1rem;
+  margin: 0 0 8px;
+}
+.cv-contact {
+  font-size: 0.92rem;
+  margin: 0;
+}
+.cv-contact a { color: var(--blue); }
+.cv-contact a:hover { color: var(--accent); }
+
+.cv-entry {
+  margin-bottom: 22px;
+  padding-bottom: 4px;
+}
+.cv-entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-bottom: 2px;
+}
+.cv-org {
+  font-weight: 600;
+  color: var(--navy);
+  font-size: 1.02rem;
+}
+.cv-date {
+  font-size: 0.87rem;
+  color: var(--text-muted);
+  font-family: "Source Serif 4", Georgia, serif;
+  font-style: italic;
+}
+.cv-role {
+  font-size: 0.95rem;
+  color: var(--blue);
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.cv-subproject {
+  margin: 14px 0 14px 6px;
+  padding-left: 14px;
+  border-left: 2px solid var(--border);
+}
+.cv-subproject strong {
+  color: var(--navy);
+  font-size: 0.97rem;
+}
+.cv-doc ul {
+  margin: 6px 0 10px;
+  padding-left: 22px;
+}
+.cv-doc li {
+  margin-bottom: 5px;
+  line-height: 1.55;
+  font-size: 0.95rem;
+}
+
+.cv-skills {
+  display: grid;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+.cv-skill-label {
+  display: inline-block;
+  min-width: 110px;
+  font-weight: 600;
+  color: var(--navy);
 }
 
 /* ----- Footer (auto-added by all pages) ----- */
@@ -336,5 +428,7 @@ a:hover {
   h1 { font-size: 1.6rem; }
   h2 { font-size: 1.25rem; }
   .project-card { padding: 20px 18px; }
-  .cv-frame-wrap { height: 80vh; min-height: 520px; }
+  .cv-doc { padding: 26px 22px; }
+  .cv-entry-head { flex-direction: column; gap: 2px; }
+  .cv-date { font-size: 0.83rem; }
 }

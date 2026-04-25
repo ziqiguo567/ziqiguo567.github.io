@@ -1,28 +1,121 @@
 ---
-title: "CV"
+title: "Curriculum Vitae"
 output:
   html_document:
     toc: false
 ---
 
-## Curriculum Vitae
-
-A PDF version of my most recent CV is embedded below. Use the buttons to download it or open it in a new tab.
-
 <div class="cv-actions">
   <a href="files/cv.pdf" download><i class="fa-solid fa-download"></i>&nbsp; Download PDF</a>
-  <a href="files/cv.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-up-right-from-square"></i>&nbsp; Open in new tab</a>
+  <a href="files/cv.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-up-right-from-square"></i>&nbsp; Open PDF in new tab</a>
 </div>
 
-<div class="cv-frame-wrap">
-  <object data="files/cv.pdf" type="application/pdf" width="100%" height="100%">
-    <iframe src="files/cv.pdf" title="Ziqi Guo — CV"></iframe>
-  </object>
-</div>
+<div class="cv-doc">
 
-<p style="margin-top: 18px; font-size: 0.9rem; color: var(--text-muted);">
-If the PDF does not render in your browser (some mobile browsers block inline PDFs), please use the <a href="files/cv.pdf">direct download link</a>.
+<div class="cv-header">
+<h2>Ziqi Guo</h2>
+<p class="cv-tagline">Biostatistics &amp; Computational Biology — SAS · Python · SQL · R</p>
+<p class="cv-contact">
+  <a href="mailto:zguo239@emory.edu"><i class="fa-solid fa-envelope"></i>&nbsp; zguo239@emory.edu</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ziqi-guo-432ab3343/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i>&nbsp; LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ziqiguo567" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>&nbsp; GitHub</a>
 </p>
+</div>
+
+## Education
+
+<div class="cv-entry">
+<div class="cv-entry-head">
+  <span class="cv-org">Emory University · Rollins School of Public Health</span>
+  <span class="cv-date">May 2026 (expected) · Atlanta, GA</span>
+</div>
+<div class="cv-role">Master of Science in Public Health, Biostatistics</div>
+</div>
+
+<div class="cv-entry">
+<div class="cv-entry-head">
+  <span class="cv-org">University of California, Davis</span>
+  <span class="cv-date">June 2024 · Davis, CA</span>
+</div>
+<div class="cv-role">Bachelor of Science, Biological Science</div>
+</div>
+
+## Clinical Research Experience
+
+<div class="cv-entry">
+<div class="cv-entry-head">
+  <span class="cv-org">Grady Memorial Hospital — Department of Orthopedics</span>
+  <span class="cv-date">October 2025 – Present · Atlanta, GA</span>
+</div>
+<div class="cv-role">Data Analyst</div>
+
+<div class="cv-subproject">
+<strong>Lumbar Spinal Stenosis Utilization Study</strong>
+<ul>
+<li>Conducted retrospective real-world-evidence study on surgical timing in lumbar spinal stenosis using the IBM MarketScan claims database (N = 2.1M) in Python.</li>
+<li>Implemented Negative Binomial, Kaplan–Meier, and Cox proportional-hazards models to assess healthcare disparities and the impact of insurance type on surgical wait times.</li>
+<li>Identified a significant dose–response relationship between pre-surgical utilization intensity and surgical delay (Q4 vs. Q1: HR = 0.17, median wait-time difference ~5–6 months) — providing critical evidence for clinical-pathway optimization (manuscript in preparation).</li>
+</ul>
+</div>
+
+<div class="cv-subproject">
+<strong>Upper-Extremity Trauma Pain-Management RCT</strong>
+<ul>
+<li>Led statistical analysis for a 116-patient upper-extremity trauma RCT evaluating an LCS intervention.</li>
+<li>Authored the Statistical Analysis Plan (SAP) defining primary and secondary endpoints, analysis populations, and pre-specified statistical methods.</li>
+<li>Built an R-based automated analysis pipeline (Makefile) covering LMM, ANCOVA, and MCID analyses.</li>
+<li>Demonstrated 6-week pain reduction (NRS −1.34, p = 0.034) and a 4.5× higher MCID achievement rate in the intervention group.</li>
+</ul>
+</div>
+
+<div class="cv-subproject">
+<strong>Osteoporosis Care Disparities Meta-Analysis</strong>
+<ul>
+<li>Conducted random-effects meta-analysis on osteoporosis care disparities across 9 studies.</li>
+<li>Quantified systematic gender gap in treatment (OR = 0.47) and DEXA screening (OR = 0.45, I² = 7.7%) — providing evidence for guideline revision targeting male and Black patients.</li>
+</ul>
+</div>
+
+</div>
+
+<div class="cv-entry">
+<div class="cv-entry-head">
+  <span class="cv-org">PATHWAYS Leadership for Progress</span>
+  <span class="cv-date">September 2024 – Present · Atlanta, GA</span>
+</div>
+<div class="cv-role">Data Analyst</div>
+<ul>
+<li>Analyzed longitudinal mental-health trajectories of 304 low-income Kenyan mothers (up to 12 follow-ups) using linear mixed-effects and regression analysis in SAS.</li>
+<li>Identified dose–response moderation of microcredit effects by ACE burden (0 ACEs: ΔK-6 = −2.9 vs. 3+ ACEs: ΔK-6 = −0.6, p = 0.035) — suggesting economic interventions alone are insufficient for high-ACE subgroups and supporting integrated trauma-informed program design.</li>
+</ul>
+</div>
+
+## Lab Experience
+
+<div class="cv-entry">
+<div class="cv-entry-head">
+  <span class="cv-org">Emory University Biostatistics Program — Capstone Project</span>
+  <span class="cv-date">May 2025 – April 2026 · Atlanta, GA</span>
+</div>
+<div class="cv-role">Researcher · Advisor: Prof. Robert Lyles</div>
+<ul>
+<li>Developed and evaluated a SIMEX-like extrapolation approach for handling left-censored exposure data in logistic regression.</li>
+<li>Conducted Monte Carlo simulation study (n = 500 / 1,000; censoring 21–50%) comparing six statistical methods under correctly specified and misspecified distributional assumptions.</li>
+<li>Demonstrated SIMEX superiority in bias reduction under model misspecification — informing robust analytic strategies for real-world biomarker data.</li>
+</ul>
+</div>
+
+## Technical Skills
+
+<div class="cv-skills">
+<div><span class="cv-skill-label">Languages</span> SAS · SQL · R · Python</div>
+<div><span class="cv-skill-label">Tools</span> VS Code · RStudio · Git · SQL Workbench · Excel</div>
+<div><span class="cv-skill-label">Methods</span> Regression Modeling · Longitudinal Analysis · Survival Analysis · Meta-Analysis · Clinical Trial Design · Missing-Data Methods · Machine Learning · Data Validation</div>
+</div>
+
+</div>
 
 <div class="site-footer">
   © 2026 Ziqi Guo · Built with R Markdown + custom CSS · <a href="https://github.com/ziqiguo567/ziqiguo567.github.io">Source</a>
