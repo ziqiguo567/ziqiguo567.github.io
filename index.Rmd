@@ -6,16 +6,14 @@ output:
 ---
 
 <div class="hero">
-  <div class="eyebrow">Hello — welcome.</div>
-  <h1>Ziqi Guo</h1>
-  <p class="lead">
-    Master of Science in Public Health candidate in Biostatistics at Emory University's Rollins School of Public Health. I build and evaluate statistical methods that make health research more honest about its data — especially when that data is censored, longitudinal, or messy in the ways real-world health data tends to be.
-  </p>
-  <div class="hero-meta">
-    <span><i class="fa-solid fa-graduation-cap"></i>&nbsp; MSPH Biostatistics, Emory · 2026</span>
-    <span><i class="fa-solid fa-location-dot"></i>&nbsp; Atlanta, GA</span>
-    <span><i class="fa-solid fa-envelope"></i>&nbsp; <a href="mailto:zguo239@emory.edu" style="color:#fff; border-bottom-color: rgba(255,255,255,0.5);">zguo239@emory.edu</a></span>
-  </div>
+<div class="eyebrow">Hello — welcome.</div>
+<h1>Ziqi Guo</h1>
+<p class="lead">Master of Science in Public Health candidate in Biostatistics at Emory University's Rollins School of Public Health. I build and evaluate statistical methods that make health research more honest about its data — especially when that data is censored, longitudinal, or messy in the ways real-world health data tends to be.</p>
+<div class="hero-meta">
+<span><i class="fa-solid fa-graduation-cap"></i>&nbsp; MSPH Biostatistics, Emory · 2026</span>
+<span><i class="fa-solid fa-location-dot"></i>&nbsp; Atlanta, GA</span>
+<span><i class="fa-solid fa-envelope"></i>&nbsp; <a href="mailto:zguo239@emory.edu" style="color:#fff; border-bottom-color: rgba(255,255,255,0.5);">zguo239@emory.edu</a></span>
+</div>
 </div>
 
 <div class="row-cols-2">
