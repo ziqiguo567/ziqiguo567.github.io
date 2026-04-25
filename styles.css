@@ -277,18 +277,20 @@ a:hover {
 .cv-frame-wrap {
   position: relative;
   width: 100%;
-  height: 90vh;
-  min-height: 700px;
+  height: 1200px;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;
   box-shadow: var(--shadow-md);
   margin-top: 18px;
 }
-.cv-frame-wrap iframe {
+.cv-frame-wrap iframe,
+.cv-frame-wrap object,
+.cv-frame-wrap embed {
   width: 100%;
   height: 100%;
   border: 0;
+  display: block;
 }
 .cv-actions {
   margin-top: 14px;
@@ -334,5 +336,5 @@ a:hover {
   h1 { font-size: 1.6rem; }
   h2 { font-size: 1.25rem; }
   .project-card { padding: 20px 18px; }
-  .cv-frame-wrap { height: 78vh; min-height: 520px; }
+  .cv-frame-wrap { height: 80vh; min-height: 520px; }
 }

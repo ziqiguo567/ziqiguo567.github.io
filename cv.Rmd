@@ -15,7 +15,9 @@ A PDF version of my most recent CV is embedded below. Use the buttons to downloa
 </div>
 
 <div class="cv-frame-wrap">
-  <iframe src="files/cv.pdf#toolbar=0&navpanes=0&view=FitH" title="Ziqi Guo — CV"></iframe>
+  <object data="files/cv.pdf" type="application/pdf" width="100%" height="100%">
+    <iframe src="files/cv.pdf" title="Ziqi Guo — CV"></iframe>
+  </object>
 </div>
 
 <p style="margin-top: 18px; font-size: 0.9rem; color: var(--text-muted);">
